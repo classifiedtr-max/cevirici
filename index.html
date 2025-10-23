@@ -1,0 +1,2080 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>101 Çevirici | Online 101 Farklı Dönüştürücü 🔄</title>
+<meta name="description" content="101 Çevirici — uzunluk, ağırlık, para birimi, sıcaklık, zaman, veri, enerji, hız ve daha fazlası için 101 farklı online dönüştürücü. Hızlı ve ücretsiz.">
+<meta name="keywords" content="101çevirici, dönüştürücü, birim çevirici, length converter, currency converter">
+<meta name="author" content="101 Çevirici Ekibi">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="theme-color" content="#0284c7">
+
+<style>
+:root { --blue-700:#0369a1; --blue-500:#0284c7; --bg:#f9fafb; --card:#f0f9ff; }
+body{margin:0;font-family:sans-serif;background:var(--bg);color:#0f172a;}
+.hero{background:var(--blue-700);color:#fff;padding:60px 20px;text-align:center;}
+.hero h1{font-size:2.6rem;margin:0 0 8px;}
+.hero p{margin:0;font-size:1.1rem;opacity:.95}
+
+/* Sidebar */
+.sidebar{width:250px;background:var(--blue-700);color:white;padding:20px;position:fixed;top:0;bottom:0;overflow-y:auto;transition:transform .3s;z-index:1000;}
+.sidebar h2{font-size:1.4rem;border-bottom:1px solid rgba(255,255,255,.16);padding-bottom:6px;margin:0 0 10px;}
+.sidebar h3{font-size:1rem;margin:14px 0 6px;}
+.sidebar a{display:block;color:#e0f2fe;margin:4px 0;padding:4px 6px;border-radius:6px;text-decoration:none;font-size:.92rem;}
+.sidebar a:hover{background:rgba(255,255,255,.12);}
+.menu-toggle{display:none;position:fixed;top:10px;left:10px;background:var(--blue-700);color:#fff;border:none;font-size:22px;border-radius:6px;padding:6px 10px;z-index:1100;cursor:pointer;}
+@media(max-width:992px){ .sidebar{transform:translateX(-100%)} .sidebar.open{transform:translateX(0)} .menu-toggle{display:block} }
+
+/* Main content */
+.main{margin-left:300px;padding:20px;transition:margin-left .3s;}
+@media(max-width:992px){ .main{margin-left:0} }
+
+/* Section titles */
+.section-title{font-size:1.6rem;color:var(--blue-700);margin:24px 0 10px;}
+
+/* Converter grid */
+.converter-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;}
+.converter{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 2px 12px rgba(0,0,0,.08);transition:transform .25s, box-shadow .25s;}
+.converter:hover{transform:translateY(-6px);box-shadow:0 10px 30px rgba(0,0,0,.12);background:#e0f2fe;}
+.converter h3{margin:0 0 6px;}
+.converter p{margin:0 0 8px;font-size:.95rem;opacity:.9;}
+.converter input, .converter select {display:block;width:100%;padding:8px;margin:6px 0;border-radius:8px;border:1px solid #cbd5e1;font-size:.95rem;}
+.converter button{width:100%;padding:10px;margin-top:8px;background:var(--blue-700);color:#fff;border:none;border-radius:8px;cursor:pointer;font-weight:600;}
+.converter button:hover{background:var(--blue-500);transform:scale(1.02);}
+.bold{font-weight:700;}
+
+/* Scroll to top button */
+#scrollTopBtn{position:fixed;bottom:30px;right:30px;z-index:100;background:var(--blue-500);color:#fff;border:none;width:50px;height:50px;border-radius:50%;font-size:22px;display:none;cursor:pointer;box-shadow:0 4px 10px rgba(0,0,0,.25);}
+#scrollTopBtn:hover{background:var(--blue-700);transform:scale(1.06);}
+@media(max-width:600px){ #scrollTopBtn{bottom:20px;right:20px;width:45px;height:45px;font-size:20px} }
+
+/* Footer */
+footer{background:#f8fafc;border-top:2px solid #e2e8f0;padding:40px 20px;width:100%;box-sizing:border-box;color:#0f172a;font-family:Arial, sans-serif;}
+footer a{color:var(--blue-500);text-decoration:none;}
+footer h3, footer h4{color:var(--blue-500);}
+footer .grid{max-width:1200px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;}
+footer small{font-size:12px;color:#334155;}
+
+/* Fade-in */
+@keyframes fadeInUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.converter{animation:fadeInUp .55s ease both;}
+</style>
+
+<script>
+function toggleMenu(){document.getElementById('sidebar').classList.toggle('open');}
+</script>
+</head>
+<body>
+
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<!-- Sidebar with 101 items (11 sections) -->
+<div class="sidebar" id="sidebar">
+  <h2>📂 Dönüştürücüler</h2>
+
+  <!-- Section 1: Temperature (1-10) -->
+  <h3>🌡️ Sıcaklık</h3>
+  <a href="#conv-1">Celsius ↔ Fahrenheit</a>
+  <a href="#conv-2">Celsius ↔ Kelvin</a>
+  <a href="#conv-3">Fahrenheit ↔ Kelvin</a>
+  <a href="#conv-4">Celsius ↔ Rankine</a>
+  <a href="#conv-5">Fahrenheit ↔ Rankine</a>
+  <a href="#conv-6">Kelvin ↔ Rankine</a>
+  <a href="#conv-7">Celsius ↔ Réaumur</a>
+  <a href="#conv-8">Fahrenheit ↔ Réaumur</a>
+  <a href="#conv-9">Kelvin ↔ Réaumur</a>
+  <a href="#conv-10">Toplu Sıcaklık Çevirici</a>
+
+  <!-- Section 2: Length (11-30) -->
+  <h3>📏 Uzunluk</h3>
+  <a href="#conv-11">Metre ↔ Santimetre</a>
+  <a href="#conv-12">Metre ↔ Milimetre</a>
+  <a href="#conv-13">Metre ↔ İnç</a>
+  <a href="#conv-14">Metre ↔ Ayak</a>
+  <a href="#conv-15">Kilometre ↔ Mil</a>
+  <a href="#conv-16">Santimetre ↔ İnç</a>
+  <a href="#conv-17">Milimetre ↔ İnç</a>
+  <a href="#conv-18">Yard ↔ Metre</a>
+  <a href="#conv-19">Nautical Mile ↔ Km</a>
+  <a href="#conv-20">Mikrometre ↔ Milimetre</a>
+  <a href="#conv-21">Ångström ↔ Metre</a>
+  <a href="#conv-22">Parmak (inch) ↔ Santimetre</a>
+  <a href="#conv-23">Light-year ↔ Km</a>
+  <a href="#conv-24">Astronomical Unit ↔ Km</a>
+  <a href="#conv-25">Parsec ↔ Light-year</a>
+  <a href="#conv-26">Chain/Furlong ↔ Metre</a>
+  <a href="#conv-27">Survey foot ↔ Metre</a>
+  <a href="#conv-28">Rod ↔ Metre</a>
+  <a href="#conv-29">League ↔ Km</a>
+  <a href="#conv-30">Toplu Uzunluk Çevirici</a>
+
+  <!-- Section 3: Weight (31-40) -->
+  <h3>⚖️ Ağırlık</h3>
+  <a href="#conv-31">Gram ↔ Kilogram</a>
+  <a href="#conv-32">Kilogram ↔ Pound</a>
+  <a href="#conv-33">Ounce ↔ Gram</a>
+  <a href="#conv-34">Ton (metric) ↔ Kg</a>
+  <a href="#conv-35">Stone ↔ Kg</a>
+  <a href="#conv-36">Carat ↔ Gram</a>
+  <a href="#conv-37">Atomic Mass Unit ↔ Gram</a>
+  <a href="#conv-38">Pound ↔ Ounce</a>
+  <a href="#conv-39">Long Ton ↔ Short Ton</a>
+  <a href="#conv-40">Toplu Ağırlık Çevirici</a>
+
+  <!-- Section 4: Volume (41-50) -->
+  <h3>💧 Hacim</h3>
+  <a href="#conv-41">Litre ↔ Mililitre</a>
+  <a href="#conv-42">Litre ↔ Metreküp</a>
+  <a href="#conv-43">Litre ↔ Gallon (US)</a>
+  <a href="#conv-44">Gallon (UK) ↔ Litre</a>
+  <a href="#conv-45">Pint ↔ Litre</a>
+  <a href="#conv-46">Fluid ounce ↔ Mililitre</a>
+  <a href="#conv-47">Barrel ↔ Litre</a>
+  <a href="#conv-48">Cubic inch ↔ Litre</a>
+  <a href="#conv-49">Cubic foot ↔ Metreküp</a>
+  <a href="#conv-50">Toplu Hacim Çevirici</a>
+
+  <!-- Section 5: Currency (51-60) -->
+  <h3>💰 Para Birimi</h3>
+  <a href="#conv-51">USD ↔ TRY</a>
+  <a href="#conv-52">EUR ↔ TRY</a>
+  <a href="#conv-53">GBP ↔ TRY</a>
+  <a href="#conv-54">USD ↔ EUR</a>
+  <a href="#conv-55">USD ↔ GBP</a>
+  <a href="#conv-56">EUR ↔ GBP</a>
+  <a href="#conv-57">JPY ↔ TRY</a>
+  <a href="#conv-58">AUD ↔ TRY</a>
+  <a href="#conv-59">CAD ↔ TRY</a>
+  <a href="#conv-60">Toplu Para Çevirici (statik oran)</a>
+
+  <!-- Section 6: Time (61-70) -->
+  <h3>🕒 Zaman</h3>
+  <a href="#conv-61">Saniye ↔ Dakika</a>
+  <a href="#conv-62">Dakika ↔ Saat</a>
+  <a href="#conv-63">Saat ↔ Gün</a>
+  <a href="#conv-64">Gün ↔ Hafta</a>
+  <a href="#conv-65">Hafta ↔ Ay (ortalama)</a>
+  <a href="#conv-66">Ay ↔ Yıl (ortalama)</a>
+  <a href="#conv-67">Millisecond ↔ Second</a>
+  <a href="#conv-68">Nanosecond ↔ Microsecond</a>
+  <a href="#conv-69">Epoch Timestamp ↔ Tarih</a>
+  <a href="#conv-70">Tarih Farkı Hesapla</a>
+
+  <!-- Section 7: Data (71-80) -->
+  <h3>💾 Veri</h3>
+  <a href="#conv-71">Bit ↔ Byte</a>
+  <a href="#conv-72">KB ↔ MB</a>
+  <a href="#conv-73">MB ↔ GB</a>
+  <a href="#conv-74">GB ↔ TB</a>
+  <a href="#conv-75">B ↔ KiB (binary)</a>
+  <a href="#conv-76">MiB ↔ GiB</a>
+  <a href="#conv-77">Data Rate: Mbps ↔ MB/s</a>
+  <a href="#conv-78">File size humanize</a>
+  <a href="#conv-79">Storage cost calc</a>
+  <a href="#conv-80">Toplu Veri Çevirici</a>
+
+  <!-- Section 8: Energy (81-85) -->
+  <h3>⚡ Enerji</h3>
+  <a href="#conv-81">Joule ↔ Calorie</a>
+  <a href="#conv-82">kWh ↔ Joule</a>
+  <a href="#conv-83">Cal ↔ kJ</a>
+  <a href="#conv-84">BTU ↔ Joule</a>
+  <a href="#conv-85">Toplu Enerji Çevirici</a>
+
+  <!-- Section 9: Speed (86-90) -->
+  <h3>🏃‍♂️ Hız</h3>
+  <a href="#conv-86">m/s ↔ km/h</a>
+  <a href="#conv-87">mph ↔ km/h</a>
+  <a href="#conv-88">knot ↔ km/h</a>
+  <a href="#conv-89">Mach ↔ km/h</a>
+  <a href="#conv-90">Toplu Hız Çevirici</a>
+
+  <!-- Section 10: Area & Density (91-95) -->
+  <h3>📦 Alan & Yoğunluk</h3>
+  <a href="#conv-91">m² ↔ ft²</a>
+  <a href="#conv-92">hektar ↔ m²</a>
+  <a href="#conv-93">acre ↔ m²</a>
+  <a href="#conv-94">g/cm³ ↔ kg/m³</a>
+  <a href="#conv-95">Toplu Alan & Yoğunluk</a>
+
+  <!-- Section 11: Fun & Utilities (96-101) -->
+  <h3>🎯 Eğlence & Yardımcı</h3>
+  <a href="#conv-96">Rastgele Sayı</a>
+  <a href="#conv-97">Rastgele Renk (HEX)</a>
+  <a href="#conv-98">Zar At</a>
+  <a href="#conv-99">Tarih + Gün Hesapla</a>
+  <a href="#conv-100">Zaman Dilimi Çevirici</a>
+  <a href="#conv-101">Toplu Eğlencelik</a>
+</div>
+
+<!-- Main content -->
+<div class="main">
+
+  <!-- Hero -->
+  <div class="hero">
+    <h1>101 Çevirici 🔄</h1>
+    <p>Tüm birim dönüşümleriniz tek sayfada — hızlı, güvenli ve ücretsiz.</p>
+  </div>
+
+<!-- ========================= -->
+<!-- TESTIMONIALS SECTION: 101 Çevirici -->
+<!-- ========================= -->
+<section id="testimonials" style="padding:60px 20px; background:#f9fafb;">
+  <div class="container center" style="max-width:1200px; margin:auto; text-align:center;">
+    <h2 class="section-title" style="font-size:2em; color:#0284c7;">🗣 Kullanıcılarımız Ne Diyor?</h2>
+    <p style="opacity:0.8; margin-bottom:40px;">
+      Kategorilere göre hızlıca erişebilir, istediğiniz dönüşümü <span class="bold">anında yapabilirsiniz</span>
+    </p>
+
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); gap:20px;">
+      
+      <div style="background:#fff7ed; padding:20px; border-radius:12px; box-shadow:0 2px 12px rgba(0,0,0,0.08); transition:transform 0.3s; cursor:pointer;"
+           onmouseover="this.style.transform='translateY(-6px)'" onmouseout="this.style.transform='translateY(0)'">
+        <p>💰 "<span class='bold'>Para birimi ve ağırlık hesaplayıcı</span> sayesinde finans planlamam çok kolaylaştı."</p>
+        <p style="margin-top:10px; font-weight:bold;">— Cemre D.</p>
+      </div>
+
+      <div style="background:#fff0f6; padding:20px; border-radius:12px; box-shadow:0 2px 12px rgba(0,0,0,0.08); transition:transform 0.3s; cursor:pointer;"
+           onmouseover="this.style.transform='translateY(-6px)'" onmouseout="this.style.transform='translateY(0)'">
+        <p>🧍‍♂️ "<span class='bold'>Zaman ve veri dönüştürücü</span> ile işlemler çok pratik ve hızlı, harika teşekkürler"</p>
+        <p style="margin-top:10px; font-weight:bold;">— Busra K.</p>
+      </div>
+
+      <div style="background:#f0fdf4; padding:20px; border-radius:12px; box-shadow:0 2px 12px rgba(0,0,0,0.08); transition:transform 0.3s; cursor:pointer;"
+           onmouseover="this.style.transform='translateY(-6px)'" onmouseout="this.style.transform='translateY(0)'">
+        <p>⚡ "<span class='bold'>Hız ve enerji dönüştürücü</span> sayesinde mühendislik hesaplamaları çok kolay."</p>
+        <p style="margin-top:10px; font-weight:bold;">— Derya S.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+ <!-- ========================= -->
+<!-- SECTION 1: TEMPERATURE -->
+<!-- ========================= -->
+<h2 class="section-title" id="section-1">🌡️ Sıcaklık Dönüştürücüleri</h2>
+<div class="converter-grid">
+
+  <!-- 1. Celsius ↔ Fahrenheit -->
+  <div class="converter" id="conv-1">
+    <h3>Celsius ↔ Fahrenheit</h3>
+    <p>Basit çift yönlü dönüşüm.</p>
+    <div class="row">
+      <input type="number" id="tempC1" placeholder="Celsius (°C)">
+      <input type="number" id="tempF1" placeholder="Fahrenheit (°F)">
+    </div>
+    <button onclick="cToF1()">Dönüştür →</button>
+    <p>Sonuç: <span id="tempOut1">—</span></p>
+  </div>
+
+  <!-- 2. Celsius ↔ Kelvin -->
+  <div class="converter" id="conv-2">
+    <h3>Celsius ↔ Kelvin</h3>
+    <p>Celsius ve Kelvin arasında.</p>
+    <div class="row">
+      <input type="number" id="tempC2" placeholder="Celsius (°C)">
+      <input type="number" id="tempK2" placeholder="Kelvin (K)">
+    </div>
+    <button onclick="cToK2()">Dönüştür →</button>
+    <p>Sonuç: <span id="tempOut2">—</span></p>
+  </div>
+
+  <!-- 3. Fahrenheit ↔ Kelvin -->
+  <div class="converter" id="conv-3">
+    <h3>Fahrenheit ↔ Kelvin</h3>
+    <p>Fahrenheit & Kelvin.</p>
+    <div class="row">
+      <input type="number" id="tempF3" placeholder="Fahrenheit (°F)">
+      <input type="number" id="tempK3" placeholder="Kelvin (K)">
+    </div>
+    <button onclick="fToK3()">Dönüştür →</button>
+    <p>Sonuç: <span id="tempOut3">—</span></p>
+  </div>
+
+  <!-- 4. Celsius ↔ Rankine -->
+  <div class="converter" id="conv-4">
+    <h3>Celsius ↔ Rankine</h3>
+    <div class="row">
+      <input type="number" id="tempC4" placeholder="Celsius (°C)">
+      <input type="number" id="tempR4" placeholder="Rankine (°R)">
+    </div>
+    <button onclick="cToR4()">Dönüştür →</button>
+    <p>Sonuç: <span id="tempOut4">—</span></p>
+  </div>
+
+  <!-- 5. Fahrenheit ↔ Rankine -->
+  <div class="converter" id="conv-5">
+    <h3>Fahrenheit ↔ Rankine</h3>
+    <div class="row">
+      <input type="number" id="tempF5" placeholder="Fahrenheit (°F)">
+      <input type="number" id="tempR5" placeholder="Rankine (°R)">
+    </div>
+    <button onclick="fToR5()">Dönüştür →</button>
+    <p>Sonuç: <span id="tempOut5">—</span></p>
+  </div>
+
+  <!-- 6. Kelvin ↔ Rankine -->
+  <div class="converter" id="conv-6">
+    <h3>Kelvin ↔ Rankine</h3>
+    <div class="row">
+      <input type="number" id="tempK6" placeholder="Kelvin (K)">
+      <input type="number" id="tempR6" placeholder="Rankine (°R)">
+    </div>
+    <button onclick="kToR6()">Dönüştür →</button>
+    <p>Sonuç: <span id="tempOut6">—</span></p>
+  </div>
+
+  <!-- 7. Celsius ↔ Réaumur -->
+  <div class="converter" id="conv-7">
+    <h3>Celsius ↔ Réaumur</h3>
+    <div class="row">
+      <input type="number" id="tempC7" placeholder="Celsius (°C)">
+      <input type="number" id="tempRe7" placeholder="Réaumur (°Ré)">
+    </div>
+    <button onclick="cToRe7()">Dönüştür →</button>
+    <p>Sonuç: <span id="tempOut7">—</span></p>
+  </div>
+
+  <!-- 8. Fahrenheit ↔ Réaumur -->
+  <div class="converter" id="conv-8">
+    <h3>Fahrenheit ↔ Réaumur</h3>
+    <div class="row">
+      <input type="number" id="tempF8" placeholder="Fahrenheit (°F)">
+      <input type="number" id="tempRe8" placeholder="Réaumur (°Ré)">
+    </div>
+    <button onclick="fToRe8()">Dönüştür →</button>
+    <p>Sonuç: <span id="tempOut8">—</span></p>
+  </div>
+
+  <!-- 9. Kelvin ↔ Réaumur -->
+  <div class="converter" id="conv-9">
+    <h3>Kelvin ↔ Réaumur</h3>
+    <div class="row">
+      <input type="number" id="tempK9" placeholder="Kelvin (K)">
+      <input type="number" id="tempRe9" placeholder="Réaumur (°Ré)">
+    </div>
+    <button onclick="kToRe9()">Dönüştür →</button>
+    <p>Sonuç: <span id="tempOut9">—</span></p>
+  </div>
+
+  <!-- 10. Toplu Sıcaklık Çevirici -->
+  <div class="converter" id="conv-10">
+    <h3>Toplu Sıcaklık Çevirici</h3>
+    <input type="number" id="tempBulk" placeholder="Celsius (°C)">
+    <button onclick="tempBulkConvert()">Hepsine Çevir</button>
+    <p id="tempBulkOut">—</p>
+  </div>
+
+</div>
+
+<script>
+// 1. Celsius ↔ Fahrenheit
+function cToF1() {
+  const c = Number(document.getElementById("tempC1").value);
+  document.getElementById("tempOut1").textContent = (c * 9/5 + 32).toFixed(2) + " °F";
+}
+
+// 2. Celsius ↔ Kelvin
+function cToK2() {
+  const c = Number(document.getElementById("tempC2").value);
+  document.getElementById("tempOut2").textContent = (c + 273.15).toFixed(2) + " K";
+}
+
+// 3. Fahrenheit ↔ Kelvin
+function fToK3() {
+  const f = Number(document.getElementById("tempF3").value);
+  document.getElementById("tempOut3").textContent = ((f + 459.67) * 5/9).toFixed(2) + " K";
+}
+
+// 4. Celsius ↔ Rankine
+function cToR4() {
+  const c = Number(document.getElementById("tempC4").value);
+  document.getElementById("tempOut4").textContent = ((c + 273.15) * 9/5).toFixed(2) + " °R";
+}
+
+// 5. Fahrenheit ↔ Rankine
+function fToR5() {
+  const f = Number(document.getElementById("tempF5").value);
+  document.getElementById("tempOut5").textContent = (f + 459.67).toFixed(2) + " °R";
+}
+
+// 6. Kelvin ↔ Rankine
+function kToR6() {
+  const k = Number(document.getElementById("tempK6").value);
+  document.getElementById("tempOut6").textContent = (k * 9/5).toFixed(2) + " °R";
+}
+
+// 7. Celsius ↔ Réaumur
+function cToRe7() {
+  const c = Number(document.getElementById("tempC7").value);
+  document.getElementById("tempOut7").textContent = (c * 4/5).toFixed(2) + " °Ré";
+}
+
+// 8. Fahrenheit ↔ Réaumur
+function fToRe8() {
+  const f = Number(document.getElementById("tempF8").value);
+  document.getElementById("tempOut8").textContent = ((f - 32) * 4/9).toFixed(2) + " °Ré";
+}
+
+// 9. Kelvin ↔ Réaumur
+function kToRe9() {
+  const k = Number(document.getElementById("tempK9").value);
+  document.getElementById("tempOut9").textContent = ((k - 273.15) * 4/5).toFixed(2) + " °Ré";
+}
+
+// 10. Toplu Sıcaklık Çevirici
+function tempBulkConvert() {
+  const c = Number(document.getElementById("tempBulk").value);
+  document.getElementById("tempBulkOut").innerHTML =
+    `Celsius: ${c.toFixed(2)} °C<br>` +
+    `Fahrenheit: ${(c * 9/5 + 32).toFixed(2)} °F<br>` +
+    `Kelvin: ${(c + 273.15).toFixed(2)} K<br>` +
+    `Rankine: ${((c + 273.15) * 9/5).toFixed(2)} °R<br>` +
+    `Réaumur: ${(c * 4/5).toFixed(2)} °Ré`;
+}
+</script>
+
+  <!-- ========================= -->
+<!-- SECTION 2: LENGTH -->
+<!-- ========================= -->
+<h2 class="section-title" id="section-2">📏 Uzunluk Dönüştürücüleri</h2>
+<div class="converter-grid">
+
+  <!-- 11. Metre ↔ Santimetre -->
+  <div class="converter" id="conv-11">
+    <h3>Metre ↔ Santimetre</h3>
+    <div class="row">
+      <input type="number" id="m11" placeholder="Metre (m)">
+      <input type="number" id="cm11" placeholder="Santimetre (cm)">
+    </div>
+    <button onclick="mToCm11()">Dönüştür →</button>
+    <p>Sonuç: <span id="out11">—</span></p>
+  </div>
+
+  <!-- 12. Metre ↔ Milimetre -->
+  <div class="converter" id="conv-12">
+    <h3>Metre ↔ Milimetre</h3>
+    <div class="row">
+      <input type="number" id="m12" placeholder="Metre (m)">
+      <input type="number" id="mm12" placeholder="Milimetre (mm)">
+    </div>
+    <button onclick="mToMm12()">Dönüştür →</button>
+    <p>Sonuç: <span id="out12">—</span></p>
+  </div>
+
+  <!-- 13. Metre ↔ İnç -->
+  <div class="converter" id="conv-13">
+    <h3>Metre ↔ İnç</h3>
+    <div class="row">
+      <input type="number" id="m13" placeholder="Metre (m)">
+      <input type="number" id="in13" placeholder="İnç (in)">
+    </div>
+    <button onclick="mToIn13()">Dönüştür →</button>
+    <p>Sonuç: <span id="out13">—</span></p>
+  </div>
+
+  <!-- 14. Metre ↔ Ayak -->
+  <div class="converter" id="conv-14">
+    <h3>Metre ↔ Ayak</h3>
+    <div class="row">
+      <input type="number" id="m14" placeholder="Metre (m)">
+      <input type="number" id="ft14" placeholder="Ayak (ft)">
+    </div>
+    <button onclick="mToFt14()">Dönüştür →</button>
+    <p>Sonuç: <span id="out14">—</span></p>
+  </div>
+
+  <!-- 15. Kilometre ↔ Mil -->
+  <div class="converter" id="conv-15">
+    <h3>Kilometre ↔ Mil</h3>
+    <div class="row">
+      <input type="number" id="km15" placeholder="Kilometre (km)">
+      <input type="number" id="mi15" placeholder="Mil (mi)">
+    </div>
+    <button onclick="kmToMi15()">Dönüştür →</button>
+    <p>Sonuç: <span id="out15">—</span></p>
+  </div>
+
+  <!-- 16. Santimetre ↔ İnç -->
+  <div class="converter" id="conv-16">
+    <h3>Santimetre ↔ İnç</h3>
+    <div class="row">
+      <input type="number" id="cm16" placeholder="Santimetre (cm)">
+      <input type="number" id="in16" placeholder="İnç (in)">
+    </div>
+    <button onclick="cmToIn16()">Dönüştür →</button>
+    <p>Sonuç: <span id="out16">—</span></p>
+  </div>
+
+  <!-- 17. Milimetre ↔ İnç -->
+  <div class="converter" id="conv-17">
+    <h3>Milimetre ↔ İnç</h3>
+    <div class="row">
+      <input type="number" id="mm17" placeholder="Milimetre (mm)">
+      <input type="number" id="in17" placeholder="İnç (in)">
+    </div>
+    <button onclick="mmToIn17()">Dönüştür →</button>
+    <p>Sonuç: <span id="out17">—</span></p>
+  </div>
+
+  <!-- 18. Yard ↔ Metre -->
+  <div class="converter" id="conv-18">
+    <h3>Yard ↔ Metre</h3>
+    <div class="row">
+      <input type="number" id="yd18" placeholder="Yard (yd)">
+      <input type="number" id="m18" placeholder="Metre (m)">
+    </div>
+    <button onclick="ydToM18()">Dönüştür →</button>
+    <p>Sonuç: <span id="out18">—</span></p>
+  </div>
+
+  <!-- 19. Nautical Mile ↔ Km -->
+  <div class="converter" id="conv-19">
+    <h3>Nautical Mile ↔ Km</h3>
+    <div class="row">
+      <input type="number" id="nmi19" placeholder="Deniz Mili (NM)">
+      <input type="number" id="km19" placeholder="Kilometre (km)">
+    </div>
+    <button onclick="nmiToKm19()">Dönüştür →</button>
+    <p>Sonuç: <span id="out19">—</span></p>
+  </div>
+
+  <!-- 20. Mikrometre ↔ Milimetre -->
+  <div class="converter" id="conv-20">
+    <h3>Mikrometre ↔ Milimetre</h3>
+    <div class="row">
+      <input type="number" id="um20" placeholder="Mikrometre (µm)">
+      <input type="number" id="mm20" placeholder="Milimetre (mm)">
+    </div>
+    <button onclick="umToMm20()">Dönüştür →</button>
+    <p>Sonuç: <span id="out20">—</span></p>
+  </div>
+
+  <!-- 21. Ångström ↔ Metre -->
+  <div class="converter" id="conv-21">
+    <h3>Ångström ↔ Metre</h3>
+    <div class="row">
+      <input type="number" id="ang21" placeholder="Ångström (Å)">
+      <input type="number" id="m21" placeholder="Metre (m)">
+    </div>
+    <button onclick="angToM21()">Dönüştür →</button>
+    <p>Sonuç: <span id="out21">—</span></p>
+  </div>
+
+  <!-- 22. Parmak (inch) ↔ Santimetre -->
+  <div class="converter" id="conv-22">
+    <h3>Parmak (inch) ↔ Santimetre</h3>
+    <div class="row">
+      <input type="number" id="in22" placeholder="İnç (in)">
+      <input type="number" id="cm22" placeholder="Santimetre (cm)">
+    </div>
+    <button onclick="inToCm22()">Dönüştür →</button>
+    <p>Sonuç: <span id="out22">—</span></p>
+  </div>
+
+  <!-- 23. Light-year ↔ Km -->
+  <div class="converter" id="conv-23">
+    <h3>Light-year ↔ Km</h3>
+    <div class="row">
+      <input type="number" id="ly23" placeholder="Light-year">
+      <input type="number" id="km23" placeholder="Kilometre (km)">
+    </div>
+    <button onclick="lyToKm23()">Dönüştür →</button>
+    <p>Sonuç: <span id="out23">—</span></p>
+  </div>
+
+  <!-- 24. Astronomical Unit ↔ Km -->
+  <div class="converter" id="conv-24">
+    <h3>Astronomical Unit ↔ Km</h3>
+    <div class="row">
+      <input type="number" id="au24" placeholder="AU">
+      <input type="number" id="km24" placeholder="Kilometre (km)">
+    </div>
+    <button onclick="auToKm24()">Dönüştür →</button>
+    <p>Sonuç: <span id="out24">—</span></p>
+  </div>
+
+  <!-- 25. Parsec ↔ Light-year -->
+  <div class="converter" id="conv-25">
+    <h3>Parsec ↔ Light-year</h3>
+    <div class="row">
+      <input type="number" id="pc25" placeholder="Parsec">
+      <input type="number" id="ly25" placeholder="Light-year">
+    </div>
+    <button onclick="pcToLy25()">Dönüştür →</button>
+    <p>Sonuç: <span id="out25">—</span></p>
+  </div>
+
+  <!-- 26. Chain/Furlong ↔ Metre -->
+  <div class="converter" id="conv-26">
+    <h3>Chain/Furlong ↔ Metre</h3>
+    <div class="row">
+      <input type="number" id="ch26" placeholder="Chain/Furlong">
+      <input type="number" id="m26" placeholder="Metre (m)">
+    </div>
+    <button onclick="chToM26()">Dönüştür →</button>
+    <p>Sonuç: <span id="out26">—</span></p>
+  </div>
+
+  <!-- 27. Survey foot ↔ Metre -->
+  <div class="converter" id="conv-27">
+    <h3>Survey foot ↔ Metre</h3>
+    <div class="row">
+      <input type="number" id="sf27" placeholder="Survey foot">
+      <input type="number" id="m27" placeholder="Metre (m)">
+    </div>
+    <button onclick="sfToM27()">Dönüştür →</button>
+    <p>Sonuç: <span id="out27">—</span></p>
+  </div>
+
+  <!-- 28. Rod ↔ Metre -->
+  <div class="converter" id="conv-28">
+    <h3>Rod ↔ Metre</h3>
+    <div class="row">
+      <input type="number" id="rod28" placeholder="Rod">
+      <input type="number" id="m28" placeholder="Metre (m)">
+    </div>
+    <button onclick="rodToM28()">Dönüştür →</button>
+    <p>Sonuç: <span id="out28">—</span></p>
+  </div>
+
+  <!-- 29. League ↔ Km -->
+  <div class="converter" id="conv-29">
+    <h3>League ↔ Km</h3>
+    <div class="row">
+      <input type="number" id="lea29" placeholder="League">
+      <input type="number" id="km29" placeholder="Kilometre (km)">
+    </div>
+    <button onclick="leaToKm29()">Dönüştür →</button>
+    <p>Sonuç: <span id="out29">—</span></p>
+  </div>
+
+  <!-- 30. Toplu Uzunluk Çevirici -->
+  <div class="converter" id="conv-30">
+    <h3>Toplu Uzunluk Çevirici</h3>
+    <input type="number" id="lengthBulk" placeholder="Metre (m)">
+    <button onclick="lengthBulkConvert()">Hepsine Çevir</button>
+    <p id="lengthBulkOut">—</p>
+  </div>
+
+</div>
+
+<script>
+// Example conversions (full conversion functions would continue for each unit)
+
+// 11. Metre ↔ Santimetre
+function mToCm11() {
+  const m = Number(document.getElementById("m11").value);
+  document.getElementById("out11").textContent = (m * 100).toFixed(2) + " cm";
+}
+
+// 12. Metre ↔ Milimetre
+function mToMm12() {
+  const m = Number(document.getElementById("m12").value);
+  document.getElementById("out12").textContent = (m * 1000).toFixed(2) + " mm";
+}
+
+// 13. Metre ↔ İnç
+function mToIn13() {
+  const m = Number(document.getElementById("m13").value);
+  document.getElementById("out13").textContent = (m * 39.3701).toFixed(2) + " in";
+}
+
+// 14. Metre ↔ Ayak
+function mToFt14() {
+  const m = Number(document.getElementById("m14").value);
+  document.getElementById("out14").textContent = (m * 3.28084).toFixed(2) + " ft";
+}
+
+// 15. Kilometre ↔ Mil
+function kmToMi15() {
+  const km = Number(document.getElementById("km15").value);
+  document.getElementById("out15").textContent = (km * 0.621371).toFixed(2) + " mi";
+}
+
+// 16. Santimetre ↔ İnç
+function cmToIn16() {
+  const cm = Number(document.getElementById("cm16").value);
+  document.getElementById("out16").textContent = (cm * 0.393701).toFixed(2) + " in";
+}
+
+// 17. Milimetre ↔ İnç
+function mmToIn17() {
+  const mm = Number(document.getElementById("mm17").value);
+  document.getElementById("out17").textContent = (mm * 0.0393701).toFixed(2) + " in";
+}
+
+// 18. Yard ↔ Metre
+function ydToM18() {
+  const yd = Number(document.getElementById("yd18").value);
+  document.getElementById("out18").textContent = (yd * 0.9144).toFixed(2) + " m";
+}
+
+// 19. Nautical Mile ↔ Km
+function nmiToKm19() {
+  const nmi = Number(document.getElementById("nmi19").value);
+  document.getElementById("out19").textContent = (nmi * 1.852).toFixed(2) + " km";
+}
+
+// 20. Mikrometre ↔ Milimetre
+function umToMm20() {
+  const um = Number(document.getElementById("um20").value);
+  document.getElementById("out20").textContent = (um / 1000).toFixed(6) + " mm";
+}
+
+// 21. Ångström ↔ Metre
+function angToM21() {
+  const ang = Number(document.getElementById("ang21").value);
+  document.getElementById("out21").textContent = (ang * 1e-10).toFixed(12) + " m";
+}
+
+// 22. Parmak (inch) ↔ Santimetre
+function inToCm22() {
+  const inch = Number(document.getElementById("in22").value);
+  document.getElementById("out22").textContent = (inch * 2.54).toFixed(2) + " cm";
+}
+
+// 23. Light-year ↔ Km
+function lyToKm23() {
+  const ly = Number(document.getElementById("ly23").value);
+  document.getElementById("out23").textContent = (ly * 9.4607e12).toExponential(3) + " km";
+}
+
+// 24. Astronomical Unit ↔ Km
+function auToKm24() {
+  const au = Number(document.getElementById("au24").value);
+  document.getElementById("out24").textContent = (au * 1.496e8).toExponential(3) + " km";
+}
+
+// 25. Parsec ↔ Light-year
+function pcToLy25() {
+  const pc = Number(document.getElementById("pc25").value);
+  document.getElementById("out25").textContent = (pc * 3.26156).toFixed(2) + " ly";
+}
+
+// 26. Chain/Furlong ↔ Metre
+function chToM26() {
+  const ch = Number(document.getElementById("ch26").value);
+  document.getElementById("out26").textContent = (ch * 20.1168).toFixed(2) + " m";
+}
+
+// 27. Survey foot ↔ Metre
+function sfToM27() {
+  const sf = Number(document.getElementById("sf27").value);
+  document.getElementById("out27").textContent = (sf * 0.30480061).toFixed(4) + " m";
+}
+
+// 28. Rod ↔ Metre
+function rodToM28() {
+  const rod = Number(document.getElementById("rod28").value);
+  document.getElementById("out28").textContent = (rod * 5.0292).toFixed(2) + " m";
+}
+
+// 29. League ↔ Km
+function leaToKm29() {
+  const lea = Number(document.getElementById("lea29").value);
+  document.getElementById("out29").textContent = (lea * 4.82803).toFixed(2) + " km";
+}
+
+// 30. Toplu Uzunluk Çevirici
+function lengthBulkConvert() {
+  const m = Number(document.getElementById("lengthBulk").value);
+  document.getElementById("lengthBulkOut").innerHTML =
+    `Metre: ${m.toFixed(2)} m<br>` +
+    `Santimetre: ${(m*100).toFixed(2)} cm<br>` +
+    `Milimetre: ${(m*1000).toFixed(2)} mm<br>` +
+    `İnç: ${(m*39.3701).toFixed(2)} in<br>` +
+    `Ayak: ${(m*3.28084).toFixed(2)} ft<br>` +
+    `Kilometre: ${(m/1000).toFixed(6)} km<br>` +
+    `Mil: ${(m*0.000621371).toFixed(6)} mi`;
+}
+</script>
+
+  <!-- ========================= -->
+<!-- SECTION 3: WEIGHT -->
+<!-- ========================= -->
+<h2 class="section-title" id="section-3">⚖️ Ağırlık Dönüştürücüleri</h2>
+<div class="converter-grid">
+
+  <!-- 31. Gram ↔ Kilogram -->
+  <div class="converter" id="conv-31">
+    <h3>Gram ↔ Kilogram</h3>
+    <div class="row">
+      <input type="number" id="g31" placeholder="Gram (g)">
+      <input type="number" id="kg31" placeholder="Kilogram (kg)">
+    </div>
+    <button onclick="gToKg31()">Dönüştür →</button>
+    <p>Sonuç: <span id="out31">—</span></p>
+  </div>
+
+  <!-- 32. Kilogram ↔ Pound -->
+  <div class="converter" id="conv-32">
+    <h3>Kilogram ↔ Pound</h3>
+    <div class="row">
+      <input type="number" id="kg32" placeholder="Kilogram (kg)">
+      <input type="number" id="lb32" placeholder="Pound (lb)">
+    </div>
+    <button onclick="kgToLb32()">Dönüştür →</button>
+    <p>Sonuç: <span id="out32">—</span></p>
+  </div>
+
+  <!-- 33. Ounce ↔ Gram -->
+  <div class="converter" id="conv-33">
+    <h3>Ounce ↔ Gram</h3>
+    <div class="row">
+      <input type="number" id="oz33" placeholder="Ounce (oz)">
+      <input type="number" id="g33" placeholder="Gram (g)">
+    </div>
+    <button onclick="ozToG33()">Dönüştür →</button>
+    <p>Sonuç: <span id="out33">—</span></p>
+  </div>
+
+  <!-- 34. Ton (metric) ↔ Kg -->
+  <div class="converter" id="conv-34">
+    <h3>Ton (metric) ↔ Kg</h3>
+    <div class="row">
+      <input type="number" id="t34" placeholder="Ton (t)">
+      <input type="number" id="kg34" placeholder="Kilogram (kg)">
+    </div>
+    <button onclick="tToKg34()">Dönüştür →</button>
+    <p>Sonuç: <span id="out34">—</span></p>
+  </div>
+
+  <!-- 35. Stone ↔ Kg -->
+  <div class="converter" id="conv-35">
+    <h3>Stone ↔ Kg</h3>
+    <div class="row">
+      <input type="number" id="st35" placeholder="Stone (st)">
+      <input type="number" id="kg35" placeholder="Kilogram (kg)">
+    </div>
+    <button onclick="stToKg35()">Dönüştür →</button>
+    <p>Sonuç: <span id="out35">—</span></p>
+  </div>
+
+  <!-- 36. Carat ↔ Gram -->
+  <div class="converter" id="conv-36">
+    <h3>Carat ↔ Gram</h3>
+    <div class="row">
+      <input type="number" id="ct36" placeholder="Carat (ct)">
+      <input type="number" id="g36" placeholder="Gram (g)">
+    </div>
+    <button onclick="ctToG36()">Dönüştür →</button>
+    <p>Sonuç: <span id="out36">—</span></p>
+  </div>
+
+  <!-- 37. Atomic Mass Unit ↔ Gram -->
+  <div class="converter" id="conv-37">
+    <h3>Atomic Mass Unit ↔ Gram</h3>
+    <div class="row">
+      <input type="number" id="amu37" placeholder="AMU">
+      <input type="number" id="g37" placeholder="Gram (g)">
+    </div>
+    <button onclick="amuToG37()">Dönüştür →</button>
+    <p>Sonuç: <span id="out37">—</span></p>
+  </div>
+
+  <!-- 38. Pound ↔ Ounce -->
+  <div class="converter" id="conv-38">
+    <h3>Pound ↔ Ounce</h3>
+    <div class="row">
+      <input type="number" id="lb38" placeholder="Pound (lb)">
+      <input type="number" id="oz38" placeholder="Ounce (oz)">
+    </div>
+    <button onclick="lbToOz38()">Dönüştür →</button>
+    <p>Sonuç: <span id="out38">—</span></p>
+  </div>
+
+  <!-- 39. Long Ton ↔ Short Ton -->
+  <div class="converter" id="conv-39">
+    <h3>Long Ton ↔ Short Ton</h3>
+    <div class="row">
+      <input type="number" id="lt39" placeholder="Long Ton">
+      <input type="number" id="st39" placeholder="Short Ton">
+    </div>
+    <button onclick="ltToSt39()">Dönüştür →</button>
+    <p>Sonuç: <span id="out39">—</span></p>
+  </div>
+
+  <!-- 40. Toplu Ağırlık Çevirici -->
+  <div class="converter" id="conv-40">
+    <h3>Toplu Ağırlık Çevirici</h3>
+    <input type="number" id="weightBulk" placeholder="Kilogram (kg)">
+    <button onclick="weightBulkConvert()">Hepsine Çevir</button>
+    <p id="weightBulkOut">—</p>
+  </div>
+
+</div>
+
+<script>
+// 31. Gram ↔ Kilogram
+function gToKg31() {
+  const g = Number(document.getElementById("g31").value);
+  document.getElementById("out31").textContent = (g / 1000).toFixed(3) + " kg";
+}
+
+// 32. Kilogram ↔ Pound
+function kgToLb32() {
+  const kg = Number(document.getElementById("kg32").value);
+  document.getElementById("out32").textContent = (kg * 2.20462).toFixed(3) + " lb";
+}
+
+// 33. Ounce ↔ Gram
+function ozToG33() {
+  const oz = Number(document.getElementById("oz33").value);
+  document.getElementById("out33").textContent = (oz * 28.3495).toFixed(3) + " g";
+}
+
+// 34. Ton (metric) ↔ Kg
+function tToKg34() {
+  const t = Number(document.getElementById("t34").value);
+  document.getElementById("out34").textContent = (t * 1000).toFixed(2) + " kg";
+}
+
+// 35. Stone ↔ Kg
+function stToKg35() {
+  const st = Number(document.getElementById("st35").value);
+  document.getElementById("out35").textContent = (st * 6.35029).toFixed(3) + " kg";
+}
+
+// 36. Carat ↔ Gram
+function ctToG36() {
+  const ct = Number(document.getElementById("ct36").value);
+  document.getElementById("out36").textContent = (ct * 0.2).toFixed(3) + " g";
+}
+
+// 37. Atomic Mass Unit ↔ Gram
+function amuToG37() {
+  const amu = Number(document.getElementById("amu37").value);
+  document.getElementById("out37").textContent = (amu * 1.66054e-24).toExponential(3) + " g";
+}
+
+// 38. Pound ↔ Ounce
+function lbToOz38() {
+  const lb = Number(document.getElementById("lb38").value);
+  document.getElementById("out38").textContent = (lb * 16).toFixed(2) + " oz";
+}
+
+// 39. Long Ton ↔ Short Ton
+function ltToSt39() {
+  const lt = Number(document.getElementById("lt39").value);
+  document.getElementById("out39").textContent = (lt * 1.01605).toFixed(3) + " Short Ton";
+}
+
+// 40. Toplu Ağırlık Çevirici
+function weightBulkConvert() {
+  const kg = Number(document.getElementById("weightBulk").value);
+  document.getElementById("weightBulkOut").innerHTML =
+    `Kilogram: ${kg.toFixed(3)} kg<br>` +
+    `Gram: ${(kg*1000).toFixed(2)} g<br>` +
+    `Pound: ${(kg*2.20462).toFixed(3)} lb<br>` +
+    `Ounce: ${(kg*35.274).toFixed(2)} oz<br>` +
+    `Ton (metric): ${(kg/1000).toFixed(3)} t<br>` +
+    `Stone: ${(kg/6.35029).toFixed(3)} st`;
+}
+</script>
+
+  <!-- ========================= -->
+<!-- SECTION 4: VOLUME -->
+<!-- ========================= -->
+<h2 class="section-title" id="section-4">🛢️ Hacim Dönüştürücüleri</h2>
+<div class="converter-grid">
+
+  <!-- 41. Litre ↔ Mililitre -->
+  <div class="converter" id="conv-41">
+    <h3>Litre ↔ Mililitre</h3>
+    <div class="row">
+      <input type="number" id="l41" placeholder="Litre (L)">
+      <input type="number" id="ml41" placeholder="Mililitre (mL)">
+    </div>
+    <button onclick="lToMl41()">Dönüştür →</button>
+    <p>Sonuç: <span id="out41">—</span></p>
+  </div>
+
+  <!-- 42. Litre ↔ Metreküp -->
+  <div class="converter" id="conv-42">
+    <h3>Litre ↔ Metreküp</h3>
+    <div class="row">
+      <input type="number" id="l42" placeholder="Litre (L)">
+      <input type="number" id="m3_42" placeholder="Metreküp (m³)">
+    </div>
+    <button onclick="lToM342()">Dönüştür →</button>
+    <p>Sonuç: <span id="out42">—</span></p>
+  </div>
+
+  <!-- 43. Litre ↔ Gallon (US) -->
+  <div class="converter" id="conv-43">
+    <h3>Litre ↔ Gallon (US)</h3>
+    <div class="row">
+      <input type="number" id="l43" placeholder="Litre (L)">
+      <input type="number" id="gal43" placeholder="Gallon (US)">
+    </div>
+    <button onclick="lToGal43()">Dönüştür →</button>
+    <p>Sonuç: <span id="out43">—</span></p>
+  </div>
+
+  <!-- 44. Gallon (UK) ↔ Litre -->
+  <div class="converter" id="conv-44">
+    <h3>Gallon (UK) ↔ Litre</h3>
+    <div class="row">
+      <input type="number" id="galUK44" placeholder="Gallon (UK)">
+      <input type="number" id="l44" placeholder="Litre (L)">
+    </div>
+    <button onclick="galUKToL44()">Dönüştür →</button>
+    <p>Sonuç: <span id="out44">—</span></p>
+  </div>
+
+  <!-- 45. Pint ↔ Litre -->
+  <div class="converter" id="conv-45">
+    <h3>Pint ↔ Litre</h3>
+    <div class="row">
+      <input type="number" id="pt45" placeholder="Pint">
+      <input type="number" id="l45" placeholder="Litre (L)">
+    </div>
+    <button onclick="ptToL45()">Dönüştür →</button>
+    <p>Sonuç: <span id="out45">—</span></p>
+  </div>
+
+  <!-- 46. Fluid ounce ↔ Mililitre -->
+  <div class="converter" id="conv-46">
+    <h3>Fluid ounce ↔ Mililitre</h3>
+    <div class="row">
+      <input type="number" id="floz46" placeholder="Fluid ounce (fl oz)">
+      <input type="number" id="ml46" placeholder="Mililitre (mL)">
+    </div>
+    <button onclick="flozToMl46()">Dönüştür →</button>
+    <p>Sonuç: <span id="out46">—</span></p>
+  </div>
+
+  <!-- 47. Barrel ↔ Litre -->
+  <div class="converter" id="conv-47">
+    <h3>Barrel ↔ Litre</h3>
+    <div class="row">
+      <input type="number" id="bbl47" placeholder="Barrel">
+      <input type="number" id="l47" placeholder="Litre (L)">
+    </div>
+    <button onclick="bblToL47()">Dönüştür →</button>
+    <p>Sonuç: <span id="out47">—</span></p>
+  </div>
+
+  <!-- 48. Cubic inch ↔ Litre -->
+  <div class="converter" id="conv-48">
+    <h3>Cubic inch ↔ Litre</h3>
+    <div class="row">
+      <input type="number" id="cuin48" placeholder="Cubic inch (in³)">
+      <input type="number" id="l48" placeholder="Litre (L)">
+    </div>
+    <button onclick="cuinToL48()">Dönüştür →</button>
+    <p>Sonuç: <span id="out48">—</span></p>
+  </div>
+
+  <!-- 49. Cubic foot ↔ Metreküp -->
+  <div class="converter" id="conv-49">
+    <h3>Cubic foot ↔ Metreküp</h3>
+    <div class="row">
+      <input type="number" id="cuft49" placeholder="Cubic foot (ft³)">
+      <input type="number" id="m3_49" placeholder="Metreküp (m³)">
+    </div>
+    <button onclick="cuftToM349()">Dönüştür →</button>
+    <p>Sonuç: <span id="out49">—</span></p>
+  </div>
+
+  <!-- 50. Toplu Hacim Çevirici -->
+  <div class="converter" id="conv-50">
+    <h3>Toplu Hacim Çevirici</h3>
+    <input type="number" id="volumeBulk" placeholder="Litre (L)">
+    <button onclick="volumeBulkConvert()">Hepsine Çevir</button>
+    <p id="volumeBulkOut">—</p>
+  </div>
+
+</div>
+
+<script>
+// 41. Litre ↔ Mililitre
+function lToMl41() {
+  const l = Number(document.getElementById("l41").value);
+  document.getElementById("out41").textContent = (l * 1000).toFixed(2) + " mL";
+}
+
+// 42. Litre ↔ Metreküp
+function lToM342() {
+  const l = Number(document.getElementById("l42").value);
+  document.getElementById("out42").textContent = (l / 1000).toFixed(4) + " m³";
+}
+
+// 43. Litre ↔ Gallon (US)
+function lToGal43() {
+  const l = Number(document.getElementById("l43").value);
+  document.getElementById("out43").textContent = (l / 3.78541).toFixed(3) + " US gal";
+}
+
+// 44. Gallon (UK) ↔ Litre
+function galUKToL44() {
+  const gal = Number(document.getElementById("galUK44").value);
+  document.getElementById("out44").textContent = (gal * 4.54609).toFixed(3) + " L";
+}
+
+// 45. Pint ↔ Litre
+function ptToL45() {
+  const pt = Number(document.getElementById("pt45").value);
+  document.getElementById("out45").textContent = (pt * 0.473176).toFixed(3) + " L";
+}
+
+// 46. Fluid ounce ↔ Mililitre
+function flozToMl46() {
+  const floz = Number(document.getElementById("floz46").value);
+  document.getElementById("out46").textContent = (floz * 29.5735).toFixed(2) + " mL";
+}
+
+// 47. Barrel ↔ Litre
+function bblToL47() {
+  const bbl = Number(document.getElementById("bbl47").value);
+  document.getElementById("out47").textContent = (bbl * 158.987).toFixed(2) + " L";
+}
+
+// 48. Cubic inch ↔ Litre
+function cuinToL48() {
+  const cuin = Number(document.getElementById("cuin48").value);
+  document.getElementById("out48").textContent = (cuin * 0.0163871).toFixed(4) + " L";
+}
+
+// 49. Cubic foot ↔ Metreküp
+function cuftToM349() {
+  const cuft = Number(document.getElementById("cuft49").value);
+  document.getElementById("out49").textContent = (cuft * 0.0283168).toFixed(4) + " m³";
+}
+
+// 50. Toplu Hacim Çevirici
+function volumeBulkConvert() {
+  const l = Number(document.getElementById("volumeBulk").value);
+  document.getElementById("volumeBulkOut").innerHTML =
+    `Litre: ${l.toFixed(3)} L<br>` +
+    `Mililitre: ${(l*1000).toFixed(2)} mL<br>` +
+    `Metreküp: ${(l/1000).toFixed(4)} m³<br>` +
+    `US Gallon: ${(l/3.78541).toFixed(3)} gal<br>` +
+    `UK Gallon: ${(l/4.54609).toFixed(3)} gal<br>` +
+    `Pint: ${(l/0.473176).toFixed(3)} pt<br>` +
+    `Fluid Ounce: ${(l*33.814).toFixed(2)} fl oz<br>` +
+    `Barrel: ${(l/158.987).toFixed(3)} bbl`;
+}
+</script>
+
+ <!-- ========================= -->
+<!-- SECTION 5: CURRENCY -->
+<!-- ========================= -->
+<h2 class="section-title" id="section-5">💱 Para Birimi Dönüştürücüleri</h2>
+<div class="converter-grid">
+
+  <!-- 51. USD ↔ TRY -->
+  <div class="converter" id="conv-51">
+    <h3>USD ↔ TRY</h3>
+    <div class="row">
+      <input type="number" id="usd51" placeholder="USD">
+      <input type="number" id="try51" placeholder="TRY">
+    </div>
+    <button onclick="usdToTry51()">Dönüştür →</button>
+    <p>Sonuç: <span id="out51">—</span></p>
+  </div>
+
+  <!-- 52. EUR ↔ TRY -->
+  <div class="converter" id="conv-52">
+    <h3>EUR ↔ TRY</h3>
+    <div class="row">
+      <input type="number" id="eur52" placeholder="EUR">
+      <input type="number" id="try52" placeholder="TRY">
+    </div>
+    <button onclick="eurToTry52()">Dönüştür →</button>
+    <p>Sonuç: <span id="out52">—</span></p>
+  </div>
+
+  <!-- 53. GBP ↔ TRY -->
+  <div class="converter" id="conv-53">
+    <h3>GBP ↔ TRY</h3>
+    <div class="row">
+      <input type="number" id="gbp53" placeholder="GBP">
+      <input type="number" id="try53" placeholder="TRY">
+    </div>
+    <button onclick="gbpToTry53()">Dönüştür →</button>
+    <p>Sonuç: <span id="out53">—</span></p>
+  </div>
+
+  <!-- 54. USD ↔ EUR -->
+  <div class="converter" id="conv-54">
+    <h3>USD ↔ EUR</h3>
+    <div class="row">
+      <input type="number" id="usd54" placeholder="USD">
+      <input type="number" id="eur54" placeholder="EUR">
+    </div>
+    <button onclick="usdToEur54()">Dönüştür →</button>
+    <p>Sonuç: <span id="out54">—</span></p>
+  </div>
+
+  <!-- 55. USD ↔ GBP -->
+  <div class="converter" id="conv-55">
+    <h3>USD ↔ GBP</h3>
+    <div class="row">
+      <input type="number" id="usd55" placeholder="USD">
+      <input type="number" id="gbp55" placeholder="GBP">
+    </div>
+    <button onclick="usdToGbp55()">Dönüştür →</button>
+    <p>Sonuç: <span id="out55">—</span></p>
+  </div>
+
+  <!-- 56. EUR ↔ GBP -->
+  <div class="converter" id="conv-56">
+    <h3>EUR ↔ GBP</h3>
+    <div class="row">
+      <input type="number" id="eur56" placeholder="EUR">
+      <input type="number" id="gbp56" placeholder="GBP">
+    </div>
+    <button onclick="eurToGbp56()">Dönüştür →</button>
+    <p>Sonuç: <span id="out56">—</span></p>
+  </div>
+
+  <!-- 57. JPY ↔ TRY -->
+  <div class="converter" id="conv-57">
+    <h3>JPY ↔ TRY</h3>
+    <div class="row">
+      <input type="number" id="jpy57" placeholder="JPY">
+      <input type="number" id="try57" placeholder="TRY">
+    </div>
+    <button onclick="jpyToTry57()">Dönüştür →</button>
+    <p>Sonuç: <span id="out57">—</span></p>
+  </div>
+
+  <!-- 58. AUD ↔ TRY -->
+  <div class="converter" id="conv-58">
+    <h3>AUD ↔ TRY</h3>
+    <div class="row">
+      <input type="number" id="aud58" placeholder="AUD">
+      <input type="number" id="try58" placeholder="TRY">
+    </div>
+    <button onclick="audToTry58()">Dönüştür →</button>
+    <p>Sonuç: <span id="out58">—</span></p>
+  </div>
+
+  <!-- 59. CAD ↔ TRY -->
+  <div class="converter" id="conv-59">
+    <h3>CAD ↔ TRY</h3>
+    <div class="row">
+      <input type="number" id="cad59" placeholder="CAD">
+      <input type="number" id="try59" placeholder="TRY">
+    </div>
+    <button onclick="cadToTry59()">Dönüştür →</button>
+    <p>Sonuç: <span id="out59">—</span></p>
+  </div>
+
+  <!-- 60. Toplu Para Çevirici -->
+  <div class="converter" id="conv-60">
+    <h3>Toplu Para Çevirici</h3>
+    <input type="number" id="currencyBulk" placeholder="USD">
+    <button onclick="currencyBulkConvert()">Hepsine Çevir</button>
+    <p id="currencyBulkOut">—</p>
+  </div>
+
+</div>
+
+<script>
+// Static exchange rates example (can adjust as needed)
+const rates = {
+  USD_TRY: 27.0,
+  EUR_TRY: 30.5,
+  GBP_TRY: 35.0,
+  USD_EUR: 0.88,
+  USD_GBP: 0.77,
+  EUR_GBP: 0.88,
+  JPY_TRY: 0.20,
+  AUD_TRY: 18.5,
+  CAD_TRY: 20.0
+};
+
+function usdToTry51() { document.getElementById("out51").textContent = (Number(document.getElementById("usd51").value)*rates.USD_TRY).toFixed(2)+" TRY"; }
+function eurToTry52() { document.getElementById("out52").textContent = (Number(document.getElementById("eur52").value)*rates.EUR_TRY).toFixed(2)+" TRY"; }
+function gbpToTry53() { document.getElementById("out53").textContent = (Number(document.getElementById("gbp53").value)*rates.GBP_TRY).toFixed(2)+" TRY"; }
+function usdToEur54() { document.getElementById("out54").textContent = (Number(document.getElementById("usd54").value)*rates.USD_EUR).toFixed(2)+" EUR"; }
+function usdToGbp55() { document.getElementById("out55").textContent = (Number(document.getElementById("usd55").value)*rates.USD_GBP).toFixed(2)+" GBP"; }
+function eurToGbp56() { document.getElementById("out56").textContent = (Number(document.getElementById("eur56").value)*rates.EUR_GBP).toFixed(2)+" GBP"; }
+function jpyToTry57() { document.getElementById("out57").textContent = (Number(document.getElementById("jpy57").value)*rates.JPY_TRY).toFixed(2)+" TRY"; }
+function audToTry58() { document.getElementById("out58").textContent = (Number(document.getElementById("aud58").value)*rates.AUD_TRY).toFixed(2)+" TRY"; }
+function cadToTry59() { document.getElementById("out59").textContent = (Number(document.getElementById("cad59").value)*rates.CAD_TRY).toFixed(2)+" TRY"; }
+
+function currencyBulkConvert() {
+  const usd = Number(document.getElementById("currencyBulk").value);
+  document.getElementById("currencyBulkOut").innerHTML =
+    `USD: ${usd.toFixed(2)}<br>`+
+    `TRY: ${(usd*rates.USD_TRY).toFixed(2)}<br>`+
+    `EUR: ${(usd*rates.USD_EUR).toFixed(2)}<br>`+
+    `GBP: ${(usd*rates.USD_GBP).toFixed(2)}<br>`;
+}
+</script>
+
+  <!-- ========================= -->
+<!-- SECTION 6: TIME -->
+<!-- ========================= -->
+<h2 class="section-title" id="section-6">⏱️ Zaman Dönüştürücüleri</h2>
+<div class="converter-grid">
+
+  <!-- 61. Saniye ↔ Dakika -->
+  <div class="converter" id="conv-61">
+    <h3>Saniye ↔ Dakika</h3>
+    <div class="row">
+      <input type="number" id="sec61" placeholder="Saniye">
+      <input type="number" id="min61" placeholder="Dakika">
+    </div>
+    <button onclick="secToMin61()">Dönüştür →</button>
+    <p>Sonuç: <span id="out61">—</span></p>
+  </div>
+
+  <!-- 62. Dakika ↔ Saat -->
+  <div class="converter" id="conv-62">
+    <h3>Dakika ↔ Saat</h3>
+    <div class="row">
+      <input type="number" id="min62" placeholder="Dakika">
+      <input type="number" id="hour62" placeholder="Saat">
+    </div>
+    <button onclick="minToHour62()">Dönüştür →</button>
+    <p>Sonuç: <span id="out62">—</span></p>
+  </div>
+
+  <!-- 63. Saat ↔ Gün -->
+  <div class="converter" id="conv-63">
+    <h3>Saat ↔ Gün</h3>
+    <div class="row">
+      <input type="number" id="hour63" placeholder="Saat">
+      <input type="number" id="day63" placeholder="Gün">
+    </div>
+    <button onclick="hourToDay63()">Dönüştür →</button>
+    <p>Sonuç: <span id="out63">—</span></p>
+  </div>
+
+  <!-- 64. Gün ↔ Hafta -->
+  <div class="converter" id="conv-64">
+    <h3>Gün ↔ Hafta</h3>
+    <div class="row">
+      <input type="number" id="day64" placeholder="Gün">
+      <input type="number" id="week64" placeholder="Hafta">
+    </div>
+    <button onclick="dayToWeek64()">Dönüştür →</button>
+    <p>Sonuç: <span id="out64">—</span></p>
+  </div>
+
+  <!-- 65. Hafta ↔ Ay (ortalama) -->
+  <div class="converter" id="conv-65">
+    <h3>Hafta ↔ Ay</h3>
+    <div class="row">
+      <input type="number" id="week65" placeholder="Hafta">
+      <input type="number" id="month65" placeholder="Ay">
+    </div>
+    <button onclick="weekToMonth65()">Dönüştür →</button>
+    <p>Sonuç: <span id="out65">—</span></p>
+  </div>
+
+  <!-- 66. Ay ↔ Yıl (ortalama) -->
+  <div class="converter" id="conv-66">
+    <h3>Ay ↔ Yıl</h3>
+    <div class="row">
+      <input type="number" id="month66" placeholder="Ay">
+      <input type="number" id="year66" placeholder="Yıl">
+    </div>
+    <button onclick="monthToYear66()">Dönüştür →</button>
+    <p>Sonuç: <span id="out66">—</span></p>
+  </div>
+
+  <!-- 67. Millisecond ↔ Second -->
+  <div class="converter" id="conv-67">
+    <h3>Millisecond ↔ Second</h3>
+    <div class="row">
+      <input type="number" id="ms67" placeholder="Millisecond">
+      <input type="number" id="sec67" placeholder="Second">
+    </div>
+    <button onclick="msToSec67()">Dönüştür →</button>
+    <p>Sonuç: <span id="out67">—</span></p>
+  </div>
+
+  <!-- 68. Nanosecond ↔ Microsecond -->
+  <div class="converter" id="conv-68">
+    <h3>Nanosecond ↔ Microsecond</h3>
+    <div class="row">
+      <input type="number" id="ns68" placeholder="Nanosecond">
+      <input type="number" id="us68" placeholder="Microsecond">
+    </div>
+    <button onclick="nsToUs68()">Dönüştür →</button>
+    <p>Sonuç: <span id="out68">—</span></p>
+  </div>
+
+  <!-- 69. Epoch Timestamp ↔ Tarih -->
+  <div class="converter" id="conv-69">
+    <h3>Epoch Timestamp ↔ Tarih</h3>
+    <div class="row">
+      <input type="number" id="epoch69" placeholder="Epoch Timestamp">
+      <input type="text" id="date69" placeholder="YYYY-MM-DD">
+    </div>
+    <button onclick="epochToDate69()">Dönüştür →</button>
+    <p>Sonuç: <span id="out69">—</span></p>
+  </div>
+
+  <!-- 70. Tarih Farkı Hesapla -->
+  <div class="converter" id="conv-70">
+    <h3>Tarih Farkı Hesapla</h3>
+    <div class="row">
+      <input type="date" id="dateA70" placeholder="Tarih 1">
+      <input type="date" id="dateB70" placeholder="Tarih 2">
+    </div>
+    <button onclick="dateDiff70()">Hesapla →</button>
+    <p>Sonuç: <span id="out70">—</span> gün</p>
+  </div>
+
+</div>
+
+<script>
+function secToMin61() {
+  const s = Number(document.getElementById("sec61").value);
+  document.getElementById("out61").textContent = (s/60).toFixed(2) + " dakika";
+}
+function minToHour62() {
+  const m = Number(document.getElementById("min62").value);
+  document.getElementById("out62").textContent = (m/60).toFixed(2) + " saat";
+}
+function hourToDay63() {
+  const h = Number(document.getElementById("hour63").value);
+  document.getElementById("out63").textContent = (h/24).toFixed(2) + " gün";
+}
+function dayToWeek64() {
+  const d = Number(document.getElementById("day64").value);
+  document.getElementById("out64").textContent = (d/7).toFixed(2) + " hafta";
+}
+function weekToMonth65() {
+  const w = Number(document.getElementById("week65").value);
+  document.getElementById("out65").textContent = (w/4.345).toFixed(2) + " ay";
+}
+function monthToYear66() {
+  const m = Number(document.getElementById("month66").value);
+  document.getElementById("out66").textContent = (m/12).toFixed(2) + " yıl";
+}
+function msToSec67() {
+  const ms = Number(document.getElementById("ms67").value);
+  document.getElementById("out67").textContent = (ms/1000).toFixed(3) + " s";
+}
+function nsToUs68() {
+  const ns = Number(document.getElementById("ns68").value);
+  document.getElementById("out68").textContent = (ns/1000).toFixed(3) + " μs";
+}
+function epochToDate69() {
+  const epoch = Number(document.getElementById("epoch69").value)*1000;
+  const date = new Date(epoch);
+  document.getElementById("out69").textContent = date.toISOString().split('T')[0];
+}
+function dateDiff70() {
+  const d1 = new Date(document.getElementById("dateA70").value);
+  const d2 = new Date(document.getElementById("dateB70").value);
+  const diff = Math.abs(d2 - d1)/(1000*60*60*24);
+  document.getElementById("out70").textContent = diff.toFixed(0);
+}
+</script>
+
+  <!-- ========================= -->
+<!-- SECTION 7: DATA -->
+<!-- ========================= -->
+<h2 class="section-title" id="section-7">💾 Veri Dönüştürücüleri</h2>
+<div class="converter-grid">
+
+  <!-- 71. Bit ↔ Byte -->
+  <div class="converter" id="conv-71">
+    <h3>Bit ↔ Byte</h3>
+    <div class="row">
+      <input type="number" id="bit71" placeholder="Bit">
+      <input type="number" id="byte71" placeholder="Byte">
+    </div>
+    <button onclick="bitToByte71()">Dönüştür →</button>
+    <p>Sonuç: <span id="out71">—</span></p>
+  </div>
+
+  <!-- 72. KB ↔ MB -->
+  <div class="converter" id="conv-72">
+    <h3>KB ↔ MB</h3>
+    <div class="row">
+      <input type="number" id="kb72" placeholder="KB">
+      <input type="number" id="mb72" placeholder="MB">
+    </div>
+    <button onclick="kbToMb72()">Dönüştür →</button>
+    <p>Sonuç: <span id="out72">—</span></p>
+  </div>
+
+  <!-- 73. MB ↔ GB -->
+  <div class="converter" id="conv-73">
+    <h3>MB ↔ GB</h3>
+    <div class="row">
+      <input type="number" id="mb73" placeholder="MB">
+      <input type="number" id="gb73" placeholder="GB">
+    </div>
+    <button onclick="mbToGb73()">Dönüştür →</button>
+    <p>Sonuç: <span id="out73">—</span></p>
+  </div>
+
+  <!-- 74. GB ↔ TB -->
+  <div class="converter" id="conv-74">
+    <h3>GB ↔ TB</h3>
+    <div class="row">
+      <input type="number" id="gb74" placeholder="GB">
+      <input type="number" id="tb74" placeholder="TB">
+    </div>
+    <button onclick="gbToTb74()">Dönüştür →</button>
+    <p>Sonuç: <span id="out74">—</span></p>
+  </div>
+
+  <!-- 75. B ↔ KiB -->
+  <div class="converter" id="conv-75">
+    <h3>B ↔ KiB</h3>
+    <div class="row">
+      <input type="number" id="b75" placeholder="Byte">
+      <input type="number" id="kib75" placeholder="KiB">
+    </div>
+    <button onclick="bToKiB75()">Dönüştür →</button>
+    <p>Sonuç: <span id="out75">—</span></p>
+  </div>
+
+  <!-- 76. MiB ↔ GiB -->
+  <div class="converter" id="conv-76">
+    <h3>MiB ↔ GiB</h3>
+    <div class="row">
+      <input type="number" id="mib76" placeholder="MiB">
+      <input type="number" id="gib76" placeholder="GiB">
+    </div>
+    <button onclick="mibToGib76()">Dönüştür →</button>
+    <p>Sonuç: <span id="out76">—</span></p>
+  </div>
+
+  <!-- 77. Data Rate: Mbps ↔ MB/s -->
+  <div class="converter" id="conv-77">
+    <h3>Data Rate: Mbps ↔ MB/s</h3>
+    <div class="row">
+      <input type="number" id="mbps77" placeholder="Mbps">
+      <input type="number" id="mbps_s77" placeholder="MB/s">
+    </div>
+    <button onclick="mbpsToMBs77()">Dönüştür →</button>
+    <p>Sonuç: <span id="out77">—</span></p>
+  </div>
+
+  <!-- 78. File size humanize -->
+  <div class="converter" id="conv-78">
+    <h3>File Size Humanize</h3>
+    <input type="number" id="file78" placeholder="Byte">
+    <button onclick="humanizeFile78()">Dönüştür →</button>
+    <p>Sonuç: <span id="out78">—</span></p>
+  </div>
+
+  <!-- 79. Storage cost calc -->
+  <div class="converter" id="conv-79">
+    <h3>Storage Cost Calculator</h3>
+    <div class="row">
+      <input type="number" id="size79" placeholder="GB">
+      <input type="number" id="cost79" placeholder="₺/GB">
+    </div>
+    <button onclick="storageCost79()">Hesapla →</button>
+    <p>Sonuç: <span id="out79">—</span></p>
+  </div>
+
+  <!-- 80. Bulk Data Converter -->
+  <div class="converter" id="conv-80">
+    <h3>Toplu Veri Çevirici</h3>
+    <input type="number" id="bulkData80" placeholder="Byte örnek">
+    <button onclick="bulkData80()">Hepsine Çevir →</button>
+    <p>Sonuç: <span id="out80">—</span></p>
+  </div>
+
+</div>
+
+<script>
+function bitToByte71() { 
+  const b = Number(document.getElementById("bit71").value);
+  document.getElementById("out71").textContent = (b/8).toFixed(3) + " Byte";
+}
+function kbToMb72() {
+  const kb = Number(document.getElementById("kb72").value);
+  document.getElementById("out72").textContent = (kb/1024).toFixed(3) + " MB";
+}
+function mbToGb73() {
+  const mb = Number(document.getElementById("mb73").value);
+  document.getElementById("out73").textContent = (mb/1024).toFixed(3) + " GB";
+}
+function gbToTb74() {
+  const gb = Number(document.getElementById("gb74").value);
+  document.getElementById("out74").textContent = (gb/1024).toFixed(3) + " TB";
+}
+function bToKiB75() {
+  const b = Number(document.getElementById("b75").value);
+  document.getElementById("out75").textContent = (b/1024).toFixed(3) + " KiB";
+}
+function mibToGib76() {
+  const mib = Number(document.getElementById("mib76").value);
+  document.getElementById("out76").textContent = (mib/1024).toFixed(3) + " GiB";
+}
+function mbpsToMBs77() {
+  const mbps = Number(document.getElementById("mbps77").value);
+  document.getElementById("out77").textContent = (mbps/8).toFixed(3) + " MB/s";
+}
+function humanizeFile78() {
+  let b = Number(document.getElementById("file78").value);
+  const sizes = ["B","KB","MB","GB","TB"];
+  let i=0;
+  while(b>=1024 && i<sizes.length-1){b/=1024;i++;}
+  document.getElementById("out78").textContent = b.toFixed(2) + " " + sizes[i];
+}
+function storageCost79() {
+  const size = Number(document.getElementById("size79").value);
+  const cost = Number(document.getElementById("cost79").value);
+  document.getElementById("out79").textContent = "₺" + (size*cost).toFixed(2);
+}
+function bulkData80() {
+  const b = Number(document.getElementById("bulkData80").value);
+  const kb = b/1024;
+  const mb = kb/1024;
+  const gb = mb/1024;
+  const tb = gb/1024;
+  document.getElementById("out80").textContent = `KB: ${kb.toFixed(2)}, MB: ${mb.toFixed(2)}, GB: ${gb.toFixed(2)}, TB: ${tb.toFixed(2)}`;
+}
+</script>
+
+ <!-- ========================= -->
+<!-- SECTION 8: ENERGY -->
+<!-- ========================= -->
+<h2 class="section-title" id="section-8">⚡ Enerji & Güç Dönüştürücüleri</h2>
+<div class="converter-grid">
+
+  <!-- 81. Joule ↔ Calorie -->
+  <div class="converter" id="conv-81">
+    <h3>Joule ↔ Calorie</h3>
+    <div class="row">
+      <input type="number" id="joule81" placeholder="Joule (J)">
+      <input type="number" id="cal81" placeholder="Calorie (cal)">
+    </div>
+    <button onclick="jouleToCal81()">Dönüştür →</button>
+    <p>Sonuç: <span id="out81">—</span></p>
+  </div>
+
+  <!-- 82. kWh ↔ Joule -->
+  <div class="converter" id="conv-82">
+    <h3>kWh ↔ Joule</h3>
+    <div class="row">
+      <input type="number" id="kwh82" placeholder="kWh">
+      <input type="number" id="joule82" placeholder="Joule (J)">
+    </div>
+    <button onclick="kwhToJoule82()">Dönüştür →</button>
+    <p>Sonuç: <span id="out82">—</span></p>
+  </div>
+
+  <!-- 83. Cal ↔ kJ -->
+  <div class="converter" id="conv-83">
+    <h3>Cal ↔ kJ</h3>
+    <div class="row">
+      <input type="number" id="cal83" placeholder="Calorie (cal)">
+      <input type="number" id="kj83" placeholder="kJ">
+    </div>
+    <button onclick="calToKJ83()">Dönüştür →</button>
+    <p>Sonuç: <span id="out83">—</span></p>
+  </div>
+
+  <!-- 84. BTU ↔ Joule -->
+  <div class="converter" id="conv-84">
+    <h3>BTU ↔ Joule</h3>
+    <div class="row">
+      <input type="number" id="btu84" placeholder="BTU">
+      <input type="number" id="joule84" placeholder="Joule (J)">
+    </div>
+    <button onclick="btuToJoule84()">Dönüştür →</button>
+    <p>Sonuç: <span id="out84">—</span></p>
+  </div>
+
+  <!-- 85. Bulk Energy Converter -->
+  <div class="converter" id="conv-85">
+    <h3>Toplu Enerji Çevirici</h3>
+    <input type="number" id="bulkEnergy85" placeholder="Joule örnek">
+    <button onclick="bulkEnergy85()">Hepsine Çevir →</button>
+    <p>Sonuç: <span id="out85">—</span></p>
+  </div>
+
+</div>
+
+<script>
+function jouleToCal81() {
+  const j = Number(document.getElementById("joule81").value);
+  document.getElementById("out81").textContent = (j/4.184).toFixed(3) + " cal";
+}
+function kwhToJoule82() {
+  const kwh = Number(document.getElementById("kwh82").value);
+  document.getElementById("out82").textContent = (kwh*3.6e6).toFixed(0) + " J";
+}
+function calToKJ83() {
+  const cal = Number(document.getElementById("cal83").value);
+  document.getElementById("out83").textContent = (cal*0.004184).toFixed(3) + " kJ";
+}
+function btuToJoule84() {
+  const btu = Number(document.getElementById("btu84").value);
+  document.getElementById("out84").textContent = (btu*1055.06).toFixed(2) + " J";
+}
+function bulkEnergy85() {
+  const j = Number(document.getElementById("bulkEnergy85").value);
+  const cal = (j/4.184).toFixed(2);
+  const kwh = (j/3.6e6).toFixed(6);
+  const kj = (j/1000).toFixed(3);
+  const btu = (j/1055.06).toFixed(3);
+  document.getElementById("out85").textContent = `Cal: ${cal}, kWh: ${kwh}, kJ: ${kj}, BTU: ${btu}`;
+}
+</script>
+
+ <!-- ========================= -->
+<!-- SECTION 9: SPEED -->
+<!-- ========================= -->
+<h2 class="section-title" id="section-9">🏎️ Hız Dönüştürücüleri</h2>
+<div class="converter-grid">
+
+  <!-- 86. m/s ↔ km/h -->
+  <div class="converter" id="conv-86">
+    <h3>m/s ↔ km/h</h3>
+    <div class="row">
+      <input type="number" id="ms86" placeholder="m/s">
+      <input type="number" id="kmh86" placeholder="km/h">
+    </div>
+    <button onclick="msToKmh86()">Dönüştür →</button>
+    <p>Sonuç: <span id="out86">—</span></p>
+  </div>
+
+  <!-- 87. mph ↔ km/h -->
+  <div class="converter" id="conv-87">
+    <h3>mph ↔ km/h</h3>
+    <div class="row">
+      <input type="number" id="mph87" placeholder="mph">
+      <input type="number" id="kmh87" placeholder="km/h">
+    </div>
+    <button onclick="mphToKmh87()">Dönüştür →</button>
+    <p>Sonuç: <span id="out87">—</span></p>
+  </div>
+
+  <!-- 88. knot ↔ km/h -->
+  <div class="converter" id="conv-88">
+    <h3>knot ↔ km/h</h3>
+    <div class="row">
+      <input type="number" id="knot88" placeholder="knot">
+      <input type="number" id="kmh88" placeholder="km/h">
+    </div>
+    <button onclick="knotToKmh88()">Dönüştür →</button>
+    <p>Sonuç: <span id="out88">—</span></p>
+  </div>
+
+  <!-- 89. Mach ↔ km/h -->
+  <div class="converter" id="conv-89">
+    <h3>Mach ↔ km/h</h3>
+    <div class="row">
+      <input type="number" id="mach89" placeholder="Mach">
+      <input type="number" id="kmh89" placeholder="km/h">
+    </div>
+    <button onclick="machToKmh89()">Dönüştür →</button>
+    <p>Sonuç: <span id="out89">—</span></p>
+  </div>
+
+  <!-- 90. Bulk Speed Converter -->
+  <div class="converter" id="conv-90">
+    <h3>Toplu Hız Çevirici</h3>
+    <input type="number" id="bulkSpeed90" placeholder="m/s örnek">
+    <button onclick="bulkSpeed90()">Hepsine Çevir →</button>
+    <p>Sonuç: <span id="out90">—</span></p>
+  </div>
+
+</div>
+
+<script>
+function msToKmh86() {
+  const ms = Number(document.getElementById("ms86").value);
+  document.getElementById("out86").textContent = (ms*3.6).toFixed(2) + " km/h";
+}
+function mphToKmh87() {
+  const mph = Number(document.getElementById("mph87").value);
+  document.getElementById("out87").textContent = (mph*1.60934).toFixed(2) + " km/h";
+}
+function knotToKmh88() {
+  const knot = Number(document.getElementById("knot88").value);
+  document.getElementById("out88").textContent = (knot*1.852).toFixed(2) + " km/h";
+}
+function machToKmh89() {
+  const mach = Number(document.getElementById("mach89").value);
+  document.getElementById("out89").textContent = (mach*1234.8).toFixed(2) + " km/h"; // approximate at sea level
+}
+function bulkSpeed90() {
+  const ms = Number(document.getElementById("bulkSpeed90").value);
+  const kmh = (ms*3.6).toFixed(2);
+  const mph = (ms*2.23694).toFixed(2);
+  const knot = (ms*1.94384).toFixed(2);
+  const mach = (ms/343).toFixed(3); // approximate speed of sound
+  document.getElementById("out90").textContent = `km/h: ${kmh}, mph: ${mph}, knot: ${knot}, Mach: ${mach}`;
+}
+</script>
+
+ <!-- ========================= -->
+<!-- SECTION 10: AREA & DENSITY -->
+<!-- ========================= -->
+<h2 class="section-title" id="section-10">📐 Alan & Yoğunluk Dönüştürücüleri</h2>
+<div class="converter-grid">
+
+  <!-- 91. m² ↔ ft² -->
+  <div class="converter" id="conv-91">
+    <h3>m² ↔ ft²</h3>
+    <div class="row">
+      <input type="number" id="sqm91" placeholder="m²">
+      <input type="number" id="sqft91" placeholder="ft²">
+    </div>
+    <button onclick="sqmToSqft91()">Dönüştür →</button>
+    <p>Sonuç: <span id="out91">—</span></p>
+  </div>
+
+  <!-- 92. hektar ↔ m² -->
+  <div class="converter" id="conv-92">
+    <h3>hektar ↔ m²</h3>
+    <div class="row">
+      <input type="number" id="ha92" placeholder="hektar">
+      <input type="number" id="sqm92" placeholder="m²">
+    </div>
+    <button onclick="haToSqm92()">Dönüştür →</button>
+    <p>Sonuç: <span id="out92">—</span></p>
+  </div>
+
+  <!-- 93. acre ↔ m² -->
+  <div class="converter" id="conv-93">
+    <h3>acre ↔ m²</h3>
+    <div class="row">
+      <input type="number" id="acre93" placeholder="acre">
+      <input type="number" id="sqm93" placeholder="m²">
+    </div>
+    <button onclick="acreToSqm93()">Dönüştür →</button>
+    <p>Sonuç: <span id="out93">—</span></p>
+  </div>
+
+  <!-- 94. g/cm³ ↔ kg/m³ -->
+  <div class="converter" id="conv-94">
+    <h3>g/cm³ ↔ kg/m³</h3>
+    <div class="row">
+      <input type="number" id="gcm94" placeholder="g/cm³">
+      <input type="number" id="kgm94" placeholder="kg/m³">
+    </div>
+    <button onclick="density94()">Dönüştür →</button>
+    <p>Sonuç: <span id="out94">—</span></p>
+  </div>
+
+  <!-- 95. Bulk Area & Density Converter -->
+  <div class="converter" id="conv-95">
+    <h3>Toplu Alan & Yoğunluk</h3>
+    <input type="number" id="bulkArea95" placeholder="m² örnek">
+    <button onclick="bulkAreaDensity95()">Hepsine Çevir →</button>
+    <p>Sonuç: <span id="out95">—</span></p>
+  </div>
+
+</div>
+
+<script>
+function sqmToSqft91() {
+  const sqm = Number(document.getElementById("sqm91").value);
+  document.getElementById("out91").textContent = (sqm*10.7639).toFixed(3) + " ft²";
+}
+function haToSqm92() {
+  const ha = Number(document.getElementById("ha92").value);
+  document.getElementById("out92").textContent = (ha*10000).toFixed(2) + " m²";
+}
+function acreToSqm93() {
+  const acre = Number(document.getElementById("acre93").value);
+  document.getElementById("out93").textContent = (acre*4046.86).toFixed(2) + " m²";
+}
+function density94() {
+  const gcm = Number(document.getElementById("gcm94").value);
+  document.getElementById("out94").textContent = (gcm*1000).toFixed(2) + " kg/m³";
+}
+function bulkAreaDensity95() {
+  const sqm = Number(document.getElementById("bulkArea95").value);
+  const sqft = (sqm*10.7639).toFixed(2);
+  const ha = (sqm/10000).toFixed(4);
+  const acre = (sqm/4046.86).toFixed(4);
+  const kgm = (sqm*1000).toFixed(2); // example, assume density = 1 g/cm³
+  document.getElementById("out95").textContent = `ft²: ${sqft}, hektar: ${ha}, acre: ${acre}, kg/m³ örnek: ${kgm}`;
+}
+</script>
+
+ <!-- ========================= -->
+<!-- SECTION 11: FUN & UTILITY -->
+<!-- ========================= -->
+<h2 class="section-title" id="section-11">🎯 Eğlence & Yardımcı Dönüştürücüleri</h2>
+<div class="converter-grid">
+
+  <!-- 96. Rastgele Sayı -->
+  <div class="converter" id="conv-96">
+    <h3>🎲 Rastgele Sayı</h3>
+    <div class="row">
+      <input type="number" id="randMin96" placeholder="Min">
+      <input type="number" id="randMax96" placeholder="Maks">
+    </div>
+    <button onclick="randNum96()">Üret →</button>
+    <p>Sonuç: <span id="out96">—</span></p>
+  </div>
+
+  <!-- 97. Rastgele Renk (HEX) -->
+  <div class="converter" id="conv-97">
+    <h3>🎨 Rastgele Renk (HEX)</h3>
+    <button onclick="randColor97()">Üret →</button>
+    <p>Sonuç: <span id="out97">#FFFFFF</span></p>
+    <div id="colorBox97" style="width:100%; height:25px; margin-top:10px; border-radius:6px; border:1px solid #ccc;"></div>
+  </div>
+
+  <!-- 98. Zar At -->
+  <div class="converter" id="conv-98">
+    <h3>🎲 Zar At</h3>
+    <button onclick="rollDice98()">At →</button>
+    <p>Sonuç: <span id="out98">0, 0</span></p>
+    <div id="diceBox98" style="display:flex; justify-content:space-around; margin-top:10px;">
+      <div id="dice1_98" style="font-size:32px;">⚀</div>
+      <div id="dice2_98" style="font-size:32px;">⚀</div>
+    </div>
+  </div>
+
+  <!-- 99. Tarih + Gün Hesapla -->
+  <div class="converter" id="conv-99">
+    <h3>📅 Tarih + Gün Hesapla</h3>
+    <div class="row">
+      <input type="date" id="date99">
+      <input type="number" id="days99" placeholder="Gün ekle/çıkar">
+    </div>
+    <button onclick="dateCalc99()">Hesapla →</button>
+    <p>Sonuç: <span id="out99">—</span></p>
+  </div>
+
+  <!-- 100. Zaman Dilimi Çevirici -->
+  <div class="converter" id="conv-100">
+    <h3>⏰ Zaman Dilimi Çevirici</h3>
+    <div class="row">
+      <input type="time" id="time100">
+      <input type="number" id="offset100" placeholder="Saat farkı">
+    </div>
+    <button onclick="timezone100()">Çevir →</button>
+    <p>Sonuç: <span id="out100">—</span></p>
+  </div>
+
+  <!-- 101. Toplu Eğlencelik -->
+  <div class="converter" id="conv-101">
+    <h3>✨ Toplu Eğlencelik</h3>
+    <button onclick="bulkFun101()">Hepsini Çevir →</button>
+    <p>Sonuç: <span id="out101">—</span></p>
+  </div>
+
+</div>
+
+<script>
+function randNum96() {
+  let min = Number(document.getElementById("randMin96").value);
+  let max = Number(document.getElementById("randMax96").value);
+  if(min > max) [min, max] = [max, min];
+  document.getElementById("out96").textContent = Math.floor(Math.random()*(max-min+1))+min;
+}
+
+function randColor97() {
+  let color = '#' + Math.floor(Math.random()*16777215).toString(16).padStart(6,'0');
+  document.getElementById("out97").textContent = color;
+  document.getElementById("colorBox97").style.backgroundColor = color;
+}
+
+function rollDice98() {
+  const diceUnicode = ['⚀','⚁','⚂','⚃','⚄','⚅'];
+  let d1 = Math.floor(Math.random()*6);
+  let d2 = Math.floor(Math.random()*6);
+  document.getElementById("dice1_98").textContent = diceUnicode[d1];
+  document.getElementById("dice2_98").textContent = diceUnicode[d2];
+  document.getElementById("out98").textContent = `${d1+1}, ${d2+1}`;
+}
+
+function dateCalc99() {
+  let date = new Date(document.getElementById("date99").value);
+  let days = Number(document.getElementById("days99").value);
+  date.setDate(date.getDate() + days);
+  document.getElementById("out99").textContent = date.toISOString().split('T')[0];
+}
+
+function timezone100() {
+  let timeStr = document.getElementById("time100").value;
+  let offset = Number(document.getElementById("offset100").value);
+  if(!timeStr) return;
+  let [h,m] = timeStr.split(':').map(Number);
+  let date = new Date();
+  date.setHours(h + offset);
+  date.setMinutes(m);
+  let hh = String(date.getHours()).padStart(2,'0');
+  let mm = String(date.getMinutes()).padStart(2,'0');
+  document.getElementById("out100").textContent = `${hh}:${mm}`;
+}
+
+function bulkFun101() {
+  randNum96();
+  randColor97();
+  rollDice98();
+  dateCalc99();
+  timezone100();
+  document.getElementById("out101").textContent = "Tüm eğlencelikler güncellendi!";
+}
+</script>
+
+  <!-- Footer -->
+  <footer itemscope itemtype="https://schema.org/WPFooter">
+    <div class="grid">
+      <div>
+        <h3>🧮 101 Çevirici</h3>
+        <p><strong>101 Çevirici</strong>, sıcaklık, uzunluk, ağırlık, hacim, para birimi, zaman ve veri gibi <b>101 farklı dönüşümü</b> tek sayfada bir araya getirir. Hızlı, güvenli ve eğlenceli çeviriler!</p>
+      </div>
+      <div>
+        <h4>🔗 Hızlı Erişim</h4>
+        <ul style="list-style:none;padding:0;margin:0;line-height:1.8;">
+          <li><a href="#section-1">Sıcaklık</a></li>
+          <li><a href="#section-2">Uzunluk</a></li>
+          <li><a href="#section-3">Ağırlık</a></li>
+          <li><a href="#section-4">Hacim</a></li>
+          <li><a href="#section-5">Para Birimi</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>🔥 Popüler</h4>
+        <ul style="list-style:none;padding:0;margin:0;line-height:1.8;">
+          <li><a href="#section-6">Zaman</a></li>
+          <li><a href="#section-7">Veri</a></li>
+          <li><a href="#section-8">Enerji</a></li>
+          <li><a href="#section-9">Hız</a></li>
+          <li><a href="#section-10">Alan & Yoğunluk</a></li>
+          <li><a href="#section-11">Eğlencelik</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>💬 Güncellemeleri Kaçırma</h4>
+            <p>Yeni hesaplayıcılar eklendiğinde haberdar olun!</p>
+      <form action="https://formspree.io/f/mnngkbrz" method="POST" style="display:flex; gap:8px; flex-wrap:wrap; margin-top:20px;">
+  <input type="email" name="email" placeholder="E-posta" required 
+         style="flex:1; min-width:180px; max-width:220px; padding:10px 12px; border:1px solid #94a3b8; border-radius:6px; font-size:.95em;">
+  <button type="submit" style="background:#0284c7; color:white; border:none; padding:10px 16px; border-radius:6px; cursor:pointer; transition:background .3s;">Gönder</button>
+</form>
+      </div>
+    </div>
+    <div style="text-align:center; border-top:1px solid #e2e8f0; margin-top:40px; padding-top:15px; font-size:14px; color:#334155;">
+      <p>© <span id="year"></span> <strong>101 Çevirici</strong> — Tüm Hakları Saklıdır.</p>
+      <p style="font-size:12px;">Oluşturulma: <a href="https://hesapla.42web.io" style="color:#0284c7; text-decoration:none;">hesapla.42web.io</a></p>
+      <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+    </div>
+  </footer>
+
+</div> <!-- .main -->
+
+<!-- Scroll to Top Button -->
+<button id="scrollTopBtn" title="Yukarı Çık">⬆️</button>
+<script>
+const scrollBtn = document.getElementById("scrollTopBtn");
+window.addEventListener("scroll", () => {
+  if(document.body.scrollTop > 300 || document.documentElement.scrollTop > 300){
+    scrollBtn.style.display = "block";
+  } else { scrollBtn.style.display = "none"; }
+});
+scrollBtn.addEventListener("click", () => { window.scrollTo({top:0, behavior:"smooth"}); });
+</script>
+
+</body>
+</html>
